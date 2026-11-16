@@ -32,7 +32,7 @@ const SITE = {
 
   // What you're working on right now, shown next to the progress bar.
   // Update it as the quarter goes, or set to "" to hide it.
-  now: "Planning Artifact 4",
+  now: "Artifact 5, week 1 of 5: Tome & Tile",
 
   // ---------- Pixel, the guide robot ----------
   // A little robot who lives in the bottom corner. On someone's first
@@ -280,14 +280,14 @@ const SITE = {
     },
     {
       number: 5,
-      status: "idea",
-      link: "",
-      cover: "",
-      title: "Pixel's arcade",
-      reflection: "All of Pixel's mini-games on their own page, so people can play without making him angry first.",
-      details: "",
-      images: [],
-      pixel: "My arcade! Finally, people can play without poking me."
+      status: "wip",
+      link: "https://github.com/Henry-theBinaryBuddies/TomeAndTile",
+      cover: "images/artifact5-cover.png",
+      title: "Tome & Tile",
+      reflection: "This turned out easier than I anticipated, though is also just the very first week. I expect things to ramp up pretty quickly as we go. I've used Roll20 back in high school when my friends first got me hooked into DND 5e, so I think I'm pretty comfortable with working on this with Adrian and Henry.",
+      details: "Tome & Tile is a browser app for playing tabletop role-playing games online: a shared map, chat, dice, initiative order and video, all in one window. We're a team of three. Henry owns the server, the rules and the map renderer, Adrian does integrations and video, and I build the web interface around the map.\n\nWeek 1 of 5: I set up my machine and read the project's rules (each person only edits their own folders, and every change goes through a reviewed pull request). I built the app shell, with panels that can dock to different sides and turn into tabs on a phone. Then I wrote three pieces, each as its own pull request: a socket client that talks to the server and rebuilds the game state from its messages; a chat and dice panel with roll cards; and an initiative bar that shows whose turn it is. I tested them against a mock server and in two browser tabs, one as the GM and one as a player.\n\nStill open: the pull requests are waiting for Henry's review, and the map canvas is next now that the renderer is packaged for the web. The repository has a dev log with an entry for each pull request.",
+      images: ["images/artifact5-app.png"],
+      pixel: "Roll for initiative! I rolled a 1. Don't tell anyone."
     }
   ]
 };

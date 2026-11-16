@@ -427,3 +427,15 @@ Add `?impact=slow&intro=on` to the address to watch it at one-tenth speed.
 - The reflection is a DRAFT to rewrite in my own words before submitting.
 
 **Tested:** all five cards the same size in one row, NEW! sticker on Artifact 2, cover and screenshot loading, the details view on desktop and phone.
+
+## 2026-11-15: Artifact 5 card (Tome & Tile), week 1 of 5
+
+**Asked:** add this week's work on Artifact 5 to the portfolio. Artifact 5 runs 5 weeks, so this is the first of five weekly updates.
+
+**What changed**
+- Artifact 5 is now **Tome & Tile** (in progress, WIP sticker), linking to the team repository (github.com/Henry-theBinaryBuddies/TomeAndTile). It replaces the Pixel's arcade idea, which is still in the git history if I want it back.
+- The cover is a screenshot of the app with a chat message and two dice rolls from a mock server. The details view has the full window.
+- The banner's "Now" line says "Artifact 5, week 1 of 5: Tome & Tile".
+- The reflection is in my own words (answers I gave to Claude's questions). The details text is a draft.
+
+**To do each week:** update the card's reflection and details, then mark it "done" at the end of week 5.
