@@ -439,3 +439,14 @@ Add `?impact=slow&intro=on` to the address to watch it at one-tenth speed.
 - The reflection is in my own words (answers I gave to Claude's questions). The details text is a draft.
 
 **To do each week:** update the card's reflection and details, then mark it "done" at the end of week 5.
+
+## 2026-11-21: Artifact 5 card (Tome & Tile), week 2 of 5
+
+**Asked:** add this week's work on Artifact 5 to the portfolio. This week was mostly about finishing the first milestone.
+
+**What changed**
+- The details text now has a "Week 2 of 5" paragraph: first pull requests reviewed and fixed, map canvas, GM map image upload, and the start of the next milestone.
+- The banner's "Now" line says "Artifact 5, week 2 of 5: Tome & Tile".
+- The reflection is this week's, in my own words (answers I gave to Claude's questions), lightly tidied for grammar.
+
+**To do each week:** update the card's reflection and details, then mark it "done" at the end of week 5.
