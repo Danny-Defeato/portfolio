@@ -459,6 +459,6 @@ Add `?impact=slow&intro=on` to the address to watch it at one-tenth speed.
 - The details text now has a "Week 3 of 5" paragraph: the third milestone's web work, the map sentence with a link to pull request #147 (GM imports a creature, places it on the map as a token, removes tokens), and what is still open.
 - The banner's "Now" line says "Artifact 5, week 3 of 5: Tome & Tile".
 - The details text shows links as plain text, so the pull request link is a typed address, not a clickable one.
-- The reflection is not changed yet. It is still last week's and needs this week's answers in my own words.
+- The reflection is this week's, in my own words (answers I gave to Claude's questions), lightly tidied for grammar. It does not repeat the map sentence; that is in the details text.
 
 **To do each week:** update the card's reflection and details, then mark it "done" at the end of week 5.
