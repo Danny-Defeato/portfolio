@@ -462,3 +462,15 @@ Add `?impact=slow&intro=on` to the address to watch it at one-tenth speed.
 - The reflection is this week's, in my own words (answers I gave to Claude's questions), lightly tidied for grammar. It does not repeat the map sentence; that is in the details text.
 
 **To do each week:** update the card's reflection and details, then mark it "done" at the end of week 5.
+
+## 2026-12-06: Artifact 5 card (Tome & Tile), week 4 of 5
+
+**Asked:** add this week's work on Artifact 5 to the portfolio. This week was the polish before the class demo.
+
+**What changed**
+- The details text now has a "Week 4 of 5" paragraph: last week's polish pull requests and the layout fixes merged, the turn strip and how-to card (#199), chat that survives a reconnect (#198, merged), the video reconnect notice and one-tap rejoin (#200), the demo script and fallback plan (#201), and what is still open.
+- The banner's "Now" line says "Artifact 5, week 4 of 5: Tome & Tile".
+- The details text shows pull requests as plain numbers, not links.
+- The reflection is last week's until I give new answers: it must be this week's, in my own words.
+
+**To do each week:** update the card's reflection and details, then mark it "done" at the end of week 5.
